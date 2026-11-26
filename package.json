@@ -1,0 +1,29 @@
+{
+  "name": "@clapclip/passport-photo-specs",
+  "version": "1.0.0",
+  "description": "Official government-sourced passport and ID photo dimensions, head-height rules, background colors, and 300 DPI pixel sizes by country.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "files": [
+    "specs.json",
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "passport-photo",
+    "id-photo",
+    "biometric-photo",
+    "dpi",
+    "photo-dimensions",
+    "icao"
+  ],
+  "homepage": "https://cutout.free/passport-photo-sizes",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ClapClip/passport-photo-specs.git"
+  },
+  "license": "MIT"
+}
