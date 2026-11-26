@@ -1,0 +1,350 @@
+{
+  "checkedOn": "2026-10-29",
+  "dpiStandard": 300,
+  "mmPerInch": 25.4,
+  "countries": [
+    {
+      "country": "Australia",
+      "document": "Passport",
+      "printMm": {
+        "width": [
+          35,
+          40
+        ],
+        "height": [
+          45,
+          50
+        ]
+      },
+      "head": "32–36 mm",
+      "background": "Plain white or light grey, contrasting with the face",
+      "digital": "Not specified in the cited source",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "Australian Passport Office: Passport photos",
+          "url": "https://www.passports.gov.au/help/passport-photos"
+        }
+      ],
+      "formattedPrintSize": "35–40 × 45–50 mm",
+      "calculatedPixelsAt300Dpi": "413–472 × 531–591 px"
+    },
+    {
+      "country": "Canada",
+      "document": "Passport",
+      "printMm": {
+        "width": 50,
+        "height": 70
+      },
+      "head": "31–36 mm",
+      "background": "Plain white or light-coloured",
+      "digital": "Online renewal: 1,200 × 1,800 to 3,000 × 4,500 px, JPEG, 200 KB–5 MB, from a commercial photographer",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "Government of Canada: Passport photos",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html"
+        }
+      ],
+      "formattedPrintSize": "50 × 70 mm",
+      "calculatedPixelsAt300Dpi": "591 × 827 px"
+    },
+    {
+      "country": "France",
+      "document": "Passport and ID card",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "head": "32–36 mm",
+      "background": "Plain and light, such as light blue or light grey. White is not allowed",
+      "digital": "Taken by an approved photographer or certified photo booth",
+      "unedited": "not specified",
+      "sources": [
+        {
+          "label": "Service-Public.fr: Photo d'identité (F10619)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10619"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "Hong Kong SAR",
+      "document": "Passport",
+      "printMm": {
+        "width": 40,
+        "height": 50
+      },
+      "head": "32–36 mm",
+      "background": "Plain white",
+      "digital": "Online: JPEG up to 5 MB; camera image at least 1,200 × 1,600 px",
+      "unedited": "not specified",
+      "sources": [
+        {
+          "label": "Immigration Department: Photograph requirements for travel document",
+          "url": "https://www.immd.gov.hk/eng/residents/immigration/traveldoc/photorequirements.html"
+        }
+      ],
+      "formattedPrintSize": "40 × 50 mm",
+      "calculatedPixelsAt300Dpi": "472 × 591 px"
+    },
+    {
+      "country": "India",
+      "document": "Passport (paper photo for DPC, SPC and CSC counters)",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "printNote": "35 × 45 mm (stated as 4.5 cm high × 3.5 cm wide)",
+      "head": "Face fills 80–85% of the photo",
+      "background": "Plain white",
+      "digital": "630 × 810 px. No photo is needed at a Passport Seva Kendra, where it is taken on site",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "Passport Seva: Application form instruction booklet",
+          "url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf"
+        },
+        {
+          "label": "Passport Seva: Guidelines for ICAO-compliant photographs",
+          "url": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm (stated as 4.5 cm high × 3.5 cm wide)",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "Ireland",
+      "document": "Passport",
+      "printMm": {
+        "width": [
+          35,
+          38
+        ],
+        "height": [
+          45,
+          50
+        ]
+      },
+      "printNote": "Minimum 35 × 45 mm, maximum 38 × 50 mm",
+      "head": "Not specified in the cited source",
+      "background": "Plain light grey, white or cream",
+      "digital": "Online: at least 715 × 951 px, JPEG, under 9 MB",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "Department of Foreign Affairs: Photo guidelines for passports",
+          "url": "https://www.ireland.ie/en/dfa/passports/photo-guidelines/"
+        }
+      ],
+      "formattedPrintSize": "Minimum 35 × 45 mm, maximum 38 × 50 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px (min. size)"
+    },
+    {
+      "country": "Japan",
+      "document": "Passport",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "head": "34 mm ± 2 mm",
+      "background": "Plain; white is recommended. Pale blue is also accepted; no gradients",
+      "digital": "Not specified in the cited source",
+      "unedited": "not specified",
+      "sources": [
+        {
+          "label": "Ministry of Foreign Affairs: Passport photo standard",
+          "url": "https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: Passport photo notice (PDF, March 2025)",
+          "url": "https://www.mofa.go.jp/mofaj/files/100171389.pdf"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "Netherlands",
+      "document": "Passport and ID card",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "head": "26–30 mm (age 11 and over)",
+      "background": "Plain light grey, light blue or white, one even colour",
+      "digital": "Not specified in the cited source",
+      "unedited": "not specified",
+      "sources": [
+        {
+          "label": "NetherlandsWorldwide: Photo requirements for passports and ID cards",
+          "url": "https://www.netherlandsworldwide.nl/passport-id-card/photo-requirements"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "New Zealand",
+      "document": "Passport",
+      "printMm": null,
+      "printNote": "No mm size; a 3:4 colour photo",
+      "head": "Not specified in the cited source",
+      "background": "Plain, light-coloured, contrasting with the face",
+      "digital": "900–4,500 px wide and 1,200–6,000 px high, JPEG, 250 KB–5 MB",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "New Zealand Passports: Passport photos",
+          "url": "https://www.passports.govt.nz/passport-photos/"
+        }
+      ],
+      "formattedPrintSize": "No mm size; a 3:4 colour photo",
+      "calculatedPixelsAt300Dpi": "—"
+    },
+    {
+      "country": "Singapore",
+      "document": "Passport",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "head": "25–35 mm",
+      "background": "Plain white; light grey if your hair is white",
+      "digital": "Online: 400 × 514 px",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "ICA: Photo guidelines",
+          "url": "https://www.ica.gov.sg/photo-guidelines"
+        },
+        {
+          "label": "ICA: Application for Singapore biometric passport (PDF)",
+          "url": "https://www.ica.gov.sg/docs/default-source/ica/forms/forms_form_imme_11_os.pdf"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "South Korea",
+      "document": "Passport",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "head": "32–36 mm",
+      "background": "Uniform white",
+      "digital": "Online: 413 × 531 px recommended (395–431 × 507–550 px accepted), JPG up to 500 KB",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "Ministry of Foreign Affairs: Passport photo",
+          "url": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32"
+        },
+        {
+          "label": "Ministry of Foreign Affairs: Online photo file",
+          "url": "https://www.passport.go.kr/home/kor/contents.do?menuPos=12"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "Taiwan",
+      "document": "Passport",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "head": "32–36 mm",
+      "background": "White",
+      "digital": "Online: at least 413 × 531 px, JPG up to 5 MB",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "Bureau of Consular Affairs: Passport photo specifications",
+          "url": "https://www.boca.gov.tw/cp-16-4123-c2932-1.html"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "United Kingdom",
+      "document": "Passport",
+      "printMm": {
+        "width": 35,
+        "height": 45
+      },
+      "head": "29–34 mm (printed photos)",
+      "background": "Printed: plain cream or light grey. Digital: plain, light-coloured",
+      "digital": "Online: at least 600 × 750 px, 50 KB–10 MB",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "GOV.UK: Printed passport photos",
+          "url": "https://www.gov.uk/photos-for-passports/photo-requirements"
+        },
+        {
+          "label": "GOV.UK: Digital passport photos",
+          "url": "https://www.gov.uk/photos-for-passports"
+        }
+      ],
+      "formattedPrintSize": "35 × 45 mm",
+      "calculatedPixelsAt300Dpi": "413 × 531 px"
+    },
+    {
+      "country": "United States",
+      "document": "Passport",
+      "printMm": {
+        "width": 51,
+        "height": 51
+      },
+      "printNote": "2 × 2 in (51 × 51 mm)",
+      "head": "25–35 mm (1 to 1 3/8 in)",
+      "background": "Plain white or off-white",
+      "digital": "Online renewal: JPG, PNG, HEIC or HEIF, 54 KB–10 MB",
+      "unedited": "required",
+      "sources": [
+        {
+          "label": "U.S. Department of State: Passport photos",
+          "url": "https://travel.state.gov/en/passports/apply/help/photos.html"
+        },
+        {
+          "label": "U.S. Department of State: Uploading a digital photo",
+          "url": "https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html"
+        }
+      ],
+      "formattedPrintSize": "2 × 2 in (51 × 51 mm)",
+      "calculatedPixelsAt300Dpi": "600 × 600 px"
+    }
+  ],
+  "capturedOnSiteCountries": [
+    {
+      "country": "Germany",
+      "text": "Paper photos are no longer accepted for passport and ID card applications made in Germany (since 1 May 2025). Applications made abroad still accept a paper photo 35 mm wide and 45 mm high, without a border.",
+      "source": {
+        "label": "Personalausweisportal: Biometrics FAQ",
+        "url": "https://www.personalausweisportal.de/SharedDocs/faqs/Webs/PA/DE/Haeufige-Fragen/2_biometrie_faq/biometrie-liste.html"
+      }
+    },
+    {
+      "country": "Malaysia",
+      "text": "The passport photo is taken at the passport office with a live facial capture device.",
+      "source": {
+        "label": "Immigration Department of Malaysia: Malaysian international passport",
+        "url": "https://www.imi.gov.my/index.php/en/main-services/passport/malaysian-international-passport/"
+      }
+    },
+    {
+      "country": "Brazil",
+      "text": "The Federal Police collects the facial photograph with your fingerprints at the appointment.",
+      "source": {
+        "label": "Polícia Federal: Passaporte",
+        "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte"
+      }
+    }
+  ]
+}
